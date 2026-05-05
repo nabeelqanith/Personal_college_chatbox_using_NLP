@@ -683,5 +683,27 @@
         "text": "\u2022 50 Years of Academic Excellence  \n\u2022 5 Lakhs+ Alumni Across the Globe  \n\u2022 450+ Ph.D Faculty Members  \n\n\u2022 1200+ Placements in 2025  \n\u2022 Highest Package: 51 LPA (Microsoft)  \n\u2022 Highest Internship: 1.25 LPM (Microsoft)  \n\n\u2022 Ranked #7 Private University in India  \n\u2022 Global Rank Band: 801\u20131000"
       }
     ]
+  },
+  {
+    "chat_id": "chat_33",
+    "title": "Programs",
+    "messages": [
+      {
+        "role": "user",
+        "text": "Programs"
+      },
+      {
+        "role": "bot",
+        "text": "\u2022 CSE (AI & ML)  \n\u2022 CSE (Cybersecurity)  \n\u2022 CSE (Data Science)  \n\u2022 CSE (AR/VR)  \n\u2022 CSE (Robotics & Automation)  \n\n\u2022 ECE (VLSI, Robotics)  \n\u2022 EEE (Renewable Energy, EV, Robotics)  \n\n\u2022 Mechanical Engineering  \n\u2022 Civil Engineering  \n\nAlso Available:  \n\u2022 Business  \n\u2022 Agriculture  \n\u2022 B.Sc  \n\u2022 B.Com  \n\u2022 BCA"
+      },
+      {
+        "role": "user",
+        "text": "Why Study at SRU ?"
+      },
+      {
+        "role": "bot",
+        "text": "\u2022 50 Years of Academic Excellence  \n\u2022 5 Lakhs+ Alumni Across the Globe  \n\u2022 450+ Ph.D Faculty Members  \n\n\u2022 1200+ Placements in 2025  \n\u2022 Highest Package: 51 LPA (Microsoft)  \n\u2022 Highest Internship: 1.25 LPM (Microsoft)  \n\n\u2022 Ranked #7 Private University in India  \n\u2022 Global Rank Band: 801\u20131000"
+      }
+    ]
   }
 ]
